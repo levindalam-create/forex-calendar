@@ -1,342 +1,6 @@
 {
   "events": [
     {
-      "title": "Bank Lending y/y",
-      "currency": "JPY",
-      "impact": "Low",
-      "date": "2026-12-07T18:50:00-05:00",
-      "forecast": "5.2%",
-      "previous": "5.2%",
-      "actual": null,
-      "hoursFromNow": -71.8,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "Current Account",
-      "currency": "JPY",
-      "impact": "Low",
-      "date": "2026-12-07T18:50:00-05:00",
-      "forecast": "2.32T",
-      "previous": "1.82T",
-      "actual": null,
-      "hoursFromNow": -71.8,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "Final GDP Price Index y/y",
-      "currency": "JPY",
-      "impact": "Low",
-      "date": "2026-12-07T18:50:00-05:00",
-      "forecast": "2.4%",
-      "previous": "2.4%",
-      "actual": null,
-      "hoursFromNow": -71.8,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "Final GDP q/q",
-      "currency": "JPY",
-      "impact": "Low",
-      "date": "2026-12-07T18:50:00-05:00",
-      "forecast": "0.0%",
-      "previous": "0.0%",
-      "actual": null,
-      "hoursFromNow": -71.8,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "BRC Retail Sales Monitor y/y",
-      "currency": "GBP",
-      "impact": "Low",
-      "date": "2026-12-07T19:01:00-05:00",
-      "forecast": "1.3%",
-      "previous": "1.1%",
-      "actual": null,
-      "hoursFromNow": -71.6,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "NAB Business Confidence",
-      "currency": "AUD",
-      "impact": "Low",
-      "date": "2026-12-07T19:30:00-05:00",
-      "forecast": null,
-      "previous": "-15",
-      "actual": null,
-      "hoursFromNow": -71.2,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "Trade Balance",
-      "currency": "CNY",
-      "impact": "Low",
-      "date": "2026-12-07T21:30:00-05:00",
-      "forecast": "810B",
-      "previous": "713B",
-      "actual": null,
-      "hoursFromNow": -69.2,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "USD-Denominated Trade Balance",
-      "currency": "CNY",
-      "impact": "Low",
-      "date": "2026-12-07T21:30:00-05:00",
-      "forecast": "120.4B",
-      "previous": "105.3B",
-      "actual": null,
-      "hoursFromNow": -69.2,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "Cash Rate",
-      "currency": "AUD",
-      "impact": "High",
-      "date": "2026-12-07T22:30:00-05:00",
-      "forecast": "4.85%",
-      "previous": "4.85%",
-      "actual": null,
-      "hoursFromNow": -68.2,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "RBA Rate Statement",
-      "currency": "AUD",
-      "impact": "High",
-      "date": "2026-12-07T22:30:00-05:00",
-      "forecast": null,
-      "previous": null,
-      "actual": null,
-      "hoursFromNow": -68.2,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "30-y Bond Auction",
-      "currency": "JPY",
-      "impact": "Low",
-      "date": "2026-12-07T22:35:00-05:00",
-      "forecast": null,
-      "previous": "3.85|3.4",
-      "actual": null,
-      "hoursFromNow": -68.1,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "RBA Press Conference",
-      "currency": "AUD",
-      "impact": "High",
-      "date": "2026-12-07T23:30:00-05:00",
-      "forecast": null,
-      "previous": null,
-      "actual": null,
-      "hoursFromNow": -67.2,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "Economy Watchers Sentiment",
-      "currency": "JPY",
-      "impact": "Low",
-      "date": "2026-12-08T00:00:00-05:00",
-      "forecast": "45.7",
-      "previous": "46.1",
-      "actual": null,
-      "hoursFromNow": -66.7,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "German Industrial Production m/m",
-      "currency": "EUR",
-      "impact": "Low",
-      "date": "2026-12-08T02:00:00-05:00",
-      "forecast": "-0.1%",
-      "previous": "0.7%",
-      "actual": null,
-      "hoursFromNow": -64.7,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "Italian Bank Holiday",
-      "currency": "EUR",
-      "impact": "Holiday",
-      "date": "2026-12-08T02:03:00-05:00",
-      "forecast": null,
-      "previous": null,
-      "actual": null,
-      "hoursFromNow": -64.6,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "French Trade Balance",
-      "currency": "EUR",
-      "impact": "Low",
-      "date": "2026-12-08T02:45:00-05:00",
-      "forecast": "-6.4B",
-      "previous": "-7.3B",
-      "actual": null,
-      "hoursFromNow": -63.9,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "10-y Bond Auction",
-      "currency": "GBP",
-      "impact": "Low",
-      "date": "2026-12-08T05:02:00-05:00",
-      "forecast": null,
-      "previous": "5.27|3.4",
-      "actual": null,
-      "hoursFromNow": -61.6,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "NFIB Small Business Index",
-      "currency": "USD",
-      "impact": "Low",
-      "date": "2026-12-08T06:00:00-05:00",
-      "forecast": "98.0",
-      "previous": "97.8",
-      "actual": null,
-      "hoursFromNow": -60.7,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "ADP Weekly Employment Change",
-      "currency": "USD",
-      "impact": "Low",
-      "date": "2026-12-08T08:14:00-05:00",
-      "forecast": null,
-      "previous": "21.0K",
-      "actual": null,
-      "hoursFromNow": -58.4,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "ADP Weekly Employment Change",
-      "currency": "USD",
-      "impact": "Low",
-      "date": "2026-12-08T08:15:00-05:00",
-      "forecast": null,
-      "previous": "16.5K",
-      "actual": null,
-      "hoursFromNow": -58.4,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "Trade Balance",
-      "currency": "CAD",
-      "impact": "Low",
-      "date": "2026-12-08T08:30:00-05:00",
-      "forecast": "4.9B",
-      "previous": "5.4B",
-      "actual": null,
-      "hoursFromNow": -58.2,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "Revised Nonfarm Productivity q/q",
-      "currency": "USD",
-      "impact": "Low",
-      "date": "2026-12-08T08:30:00-05:00",
-      "forecast": "4.5%",
-      "previous": "3.6%",
-      "actual": null,
-      "hoursFromNow": -58.2,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "Revised Unit Labor Costs q/q",
-      "currency": "USD",
-      "impact": "Low",
-      "date": "2026-12-08T08:30:00-05:00",
-      "forecast": "-1.4%",
-      "previous": "-0.7%",
-      "actual": null,
-      "hoursFromNow": -58.2,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "Trade Balance",
-      "currency": "USD",
-      "impact": "Low",
-      "date": "2026-12-08T08:30:00-05:00",
-      "forecast": "-119.3B",
-      "previous": "-105.0B",
-      "actual": null,
-      "hoursFromNow": -58.2,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "Treasury Sec Bessent Speaks",
-      "currency": "USD",
-      "impact": "Medium",
-      "date": "2026-12-08T09:30:00-05:00",
-      "forecast": null,
-      "previous": null,
-      "actual": null,
-      "hoursFromNow": -57.2,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "10-y Bond Auction",
-      "currency": "USD",
-      "impact": "Low",
-      "date": "2026-12-08T13:01:00-05:00",
-      "forecast": null,
-      "previous": "5.02|2.5",
-      "actual": null,
-      "hoursFromNow": -53.6,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "API Weekly Statistical Bulletin",
-      "currency": "USD",
-      "impact": "Low",
-      "date": "2026-12-08T16:30:00-05:00",
-      "forecast": null,
-      "previous": null,
-      "actual": null,
-      "hoursFromNow": -50.2,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "M2 Money Stock y/y",
-      "currency": "JPY",
-      "impact": "Low",
-      "date": "2026-12-08T18:50:00-05:00",
-      "forecast": "1.7%",
-      "previous": "1.7%",
-      "actual": null,
-      "hoursFromNow": -47.8,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
       "title": "Official Cash Rate",
       "currency": "NZD",
       "impact": "High",
@@ -344,7 +8,7 @@
       "forecast": "3.00%",
       "previous": "2.75%",
       "actual": null,
-      "hoursFromNow": -46.7,
+      "hoursFromNow": -71,
       "isUpcoming": false,
       "isPast": false
     },
@@ -356,7 +20,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -46.7,
+      "hoursFromNow": -71,
       "isUpcoming": false,
       "isPast": false
     },
@@ -368,7 +32,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -46.7,
+      "hoursFromNow": -71,
       "isUpcoming": false,
       "isPast": false
     },
@@ -380,7 +44,7 @@
       "forecast": "0.6%",
       "previous": "0.7%",
       "actual": null,
-      "hoursFromNow": -46.2,
+      "hoursFromNow": -70.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -392,7 +56,7 @@
       "forecast": "5.2%",
       "previous": "5.7%",
       "actual": null,
-      "hoursFromNow": -46.2,
+      "hoursFromNow": -70.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -404,7 +68,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -45.7,
+      "hoursFromNow": -70,
       "isUpcoming": false,
       "isPast": false
     },
@@ -416,7 +80,7 @@
       "forecast": null,
       "previous": "42.5%",
       "actual": null,
-      "hoursFromNow": -41.7,
+      "hoursFromNow": -66,
       "isUpcoming": false,
       "isPast": false
     },
@@ -428,7 +92,7 @@
       "forecast": "16.7B",
       "previous": "15.6B",
       "actual": null,
-      "hoursFromNow": -40.7,
+      "hoursFromNow": -65,
       "isUpcoming": false,
       "isPast": false
     },
@@ -440,7 +104,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -38.5,
+      "hoursFromNow": -62.8,
       "isUpcoming": false,
       "isPast": false
     },
@@ -452,7 +116,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -37.7,
+      "hoursFromNow": -62,
       "isUpcoming": false,
       "isPast": false
     },
@@ -464,7 +128,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -32.9,
+      "hoursFromNow": -57.2,
       "isUpcoming": false,
       "isPast": false
     },
@@ -476,7 +140,7 @@
       "forecast": "2.75%",
       "previous": "2.50%",
       "actual": null,
-      "hoursFromNow": -32.9,
+      "hoursFromNow": -57.2,
       "isUpcoming": false,
       "isPast": false
     },
@@ -488,7 +152,7 @@
       "forecast": "3.65M",
       "previous": "3.75M",
       "actual": null,
-      "hoursFromNow": -32.7,
+      "hoursFromNow": -57,
       "isUpcoming": false,
       "isPast": false
     },
@@ -500,7 +164,7 @@
       "forecast": "0.8%",
       "previous": "0.9%",
       "actual": null,
-      "hoursFromNow": -32.7,
+      "hoursFromNow": -57,
       "isUpcoming": false,
       "isPast": false
     },
@@ -512,7 +176,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -32.2,
+      "hoursFromNow": -56.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -524,7 +188,7 @@
       "forecast": "1.5M",
       "previous": "3.3M",
       "actual": null,
-      "hoursFromNow": -32.2,
+      "hoursFromNow": -56.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -536,7 +200,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -29.7,
+      "hoursFromNow": -54,
       "isUpcoming": false,
       "isPast": false
     },
@@ -548,7 +212,7 @@
       "forecast": "4.25%",
       "previous": "4.00%",
       "actual": null,
-      "hoursFromNow": -28.7,
+      "hoursFromNow": -53,
       "isUpcoming": false,
       "isPast": false
     },
@@ -560,7 +224,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -28.7,
+      "hoursFromNow": -53,
       "isUpcoming": false,
       "isPast": false
     },
@@ -572,7 +236,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -28.7,
+      "hoursFromNow": -53,
       "isUpcoming": false,
       "isPast": false
     },
@@ -584,7 +248,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -28.2,
+      "hoursFromNow": -52.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -596,7 +260,7 @@
       "forecast": null,
       "previous": "2.6%",
       "actual": null,
-      "hoursFromNow": -25.9,
+      "hoursFromNow": -50.2,
       "isUpcoming": false,
       "isPast": false
     },
@@ -608,7 +272,7 @@
       "forecast": "8.2",
       "previous": "7.6",
       "actual": null,
-      "hoursFromNow": -23.8,
+      "hoursFromNow": -48.2,
       "isUpcoming": false,
       "isPast": false
     },
@@ -620,7 +284,7 @@
       "forecast": "7.1%",
       "previous": "7.1%",
       "actual": null,
-      "hoursFromNow": -23.8,
+      "hoursFromNow": -48.2,
       "isUpcoming": false,
       "isPast": false
     },
@@ -632,7 +296,7 @@
       "forecast": "-37%",
       "previous": "-36%",
       "actual": null,
-      "hoursFromNow": -23.6,
+      "hoursFromNow": -48,
       "isUpcoming": false,
       "isPast": false
     },
@@ -644,7 +308,7 @@
       "forecast": "-0.5%",
       "previous": "-0.5%",
       "actual": null,
-      "hoursFromNow": -16.7,
+      "hoursFromNow": -41,
       "isUpcoming": false,
       "isPast": false
     },
@@ -656,7 +320,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -15.2,
+      "hoursFromNow": -39.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -668,7 +332,7 @@
       "forecast": "0.00%",
       "previous": "0.00%",
       "actual": null,
-      "hoursFromNow": -15.2,
+      "hoursFromNow": -39.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -680,7 +344,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -14.7,
+      "hoursFromNow": -39,
       "isUpcoming": false,
       "isPast": false
     },
@@ -692,7 +356,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -13.4,
+      "hoursFromNow": -37.7,
       "isUpcoming": false,
       "isPast": false
     },
@@ -704,7 +368,7 @@
       "forecast": "0.2%",
       "previous": "0.3%",
       "actual": null,
-      "hoursFromNow": -10.2,
+      "hoursFromNow": -34.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -716,7 +380,7 @@
       "forecast": "2.9%",
       "previous": "2.6%",
       "actual": null,
-      "hoursFromNow": -10.2,
+      "hoursFromNow": -34.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -728,7 +392,7 @@
       "forecast": "-0.1%",
       "previous": "0.4%",
       "actual": null,
-      "hoursFromNow": -10.2,
+      "hoursFromNow": -34.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -740,7 +404,7 @@
       "forecast": "3.7%",
       "previous": "3.7%",
       "actual": null,
-      "hoursFromNow": -10.2,
+      "hoursFromNow": -34.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -752,7 +416,7 @@
       "forecast": "192K",
       "previous": "181K",
       "actual": null,
-      "hoursFromNow": -10.2,
+      "hoursFromNow": -34.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -764,7 +428,7 @@
       "forecast": "-27B",
       "previous": "-24B",
       "actual": null,
-      "hoursFromNow": -8.2,
+      "hoursFromNow": -32.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -776,7 +440,7 @@
       "forecast": null,
       "previous": "5.44|2.4",
       "actual": null,
-      "hoursFromNow": -5.6,
+      "hoursFromNow": -30,
       "isUpcoming": false,
       "isPast": false
     },
@@ -788,7 +452,19 @@
       "forecast": "-264.7B",
       "previous": "-404.1B",
       "actual": null,
-      "hoursFromNow": -4.7,
+      "hoursFromNow": -29,
+      "isUpcoming": false,
+      "isPast": false
+    },
+    {
+      "title": "Mid-Year Economic and Fiscal Outlook",
+      "currency": "AUD",
+      "impact": "Low",
+      "date": "2026-12-10T16:30:00-05:00",
+      "forecast": null,
+      "previous": null,
+      "actual": null,
+      "hoursFromNow": -26.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -800,20 +476,8 @@
       "forecast": null,
       "previous": "54.9",
       "actual": null,
-      "hoursFromNow": -2.2,
+      "hoursFromNow": -26.5,
       "isUpcoming": false,
-      "isPast": true
-    },
-    {
-      "title": "Mid-Year Economic and Fiscal Outlook",
-      "currency": "AUD",
-      "impact": "Low",
-      "date": "2026-12-10T19:03:00-05:00",
-      "forecast": null,
-      "previous": null,
-      "actual": null,
-      "hoursFromNow": 0.4,
-      "isUpcoming": true,
       "isPast": false
     },
     {
@@ -824,8 +488,8 @@
       "forecast": "0.1%",
       "previous": "0.2%",
       "actual": null,
-      "hoursFromNow": 7.3,
-      "isUpcoming": true,
+      "hoursFromNow": -17,
+      "isUpcoming": false,
       "isPast": false
     },
     {
@@ -836,8 +500,8 @@
       "forecast": "-0.3%",
       "previous": "0.8%",
       "actual": null,
-      "hoursFromNow": 7.3,
-      "isUpcoming": true,
+      "hoursFromNow": -17,
+      "isUpcoming": false,
       "isPast": false
     },
     {
@@ -848,8 +512,8 @@
       "forecast": "-21.0B",
       "previous": "-22.3B",
       "actual": null,
-      "hoursFromNow": 7.3,
-      "isUpcoming": true,
+      "hoursFromNow": -17,
+      "isUpcoming": false,
       "isPast": false
     },
     {
@@ -860,8 +524,8 @@
       "forecast": "0.6%",
       "previous": "0.9%",
       "actual": null,
-      "hoursFromNow": 7.3,
-      "isUpcoming": true,
+      "hoursFromNow": -17,
+      "isUpcoming": false,
       "isPast": false
     },
     {
@@ -872,8 +536,8 @@
       "forecast": "-0.1%",
       "previous": "0.3%",
       "actual": null,
-      "hoursFromNow": 7.3,
-      "isUpcoming": true,
+      "hoursFromNow": -17,
+      "isUpcoming": false,
       "isPast": false
     },
     {
@@ -884,8 +548,8 @@
       "forecast": "0.0%",
       "previous": "0.7%",
       "actual": null,
-      "hoursFromNow": 7.3,
-      "isUpcoming": true,
+      "hoursFromNow": -17,
+      "isUpcoming": false,
       "isPast": false
     },
     {
@@ -896,8 +560,8 @@
       "forecast": "-0.7%",
       "previous": "-0.7%",
       "actual": null,
-      "hoursFromNow": 8.1,
-      "isUpcoming": true,
+      "hoursFromNow": -16.2,
+      "isUpcoming": false,
       "isPast": false
     },
     {
@@ -908,32 +572,8 @@
       "forecast": "-0.2%",
       "previous": "1.2%",
       "actual": null,
-      "hoursFromNow": 9.3,
-      "isUpcoming": true,
-      "isPast": false
-    },
-    {
-      "title": "M2 Money Supply y/y",
-      "currency": "CNY",
-      "impact": "Low",
-      "date": "2026-12-11T04:03:00-05:00",
-      "forecast": "7.1%",
-      "previous": "7.1%",
-      "actual": null,
-      "hoursFromNow": 9.4,
-      "isUpcoming": true,
-      "isPast": false
-    },
-    {
-      "title": "New Loans",
-      "currency": "CNY",
-      "impact": "Low",
-      "date": "2026-12-11T04:03:00-05:00",
-      "forecast": "220B",
-      "previous": "-100B",
-      "actual": null,
-      "hoursFromNow": 9.4,
-      "isUpcoming": true,
+      "hoursFromNow": -15,
+      "isUpcoming": false,
       "isPast": false
     },
     {
@@ -944,8 +584,8 @@
       "forecast": null,
       "previous": "3.2%",
       "actual": null,
-      "hoursFromNow": 9.8,
-      "isUpcoming": true,
+      "hoursFromNow": -14.5,
+      "isUpcoming": false,
       "isPast": false
     },
     {
@@ -956,8 +596,8 @@
       "forecast": "5.6%",
       "previous": "5.6%",
       "actual": null,
-      "hoursFromNow": 10.3,
-      "isUpcoming": true,
+      "hoursFromNow": -14,
+      "isUpcoming": false,
       "isPast": false
     },
     {
@@ -968,8 +608,8 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": 10.6,
-      "isUpcoming": true,
+      "hoursFromNow": -13.7,
+      "isUpcoming": false,
       "isPast": false
     },
     {
@@ -980,8 +620,8 @@
       "forecast": "1.3%",
       "previous": "-4.1%",
       "actual": null,
-      "hoursFromNow": 13.8,
-      "isUpcoming": true,
+      "hoursFromNow": -10.5,
+      "isUpcoming": false,
       "isPast": false
     },
     {
@@ -992,8 +632,8 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": 15,
-      "isUpcoming": true,
+      "hoursFromNow": -9.3,
+      "isUpcoming": false,
       "isPast": false
     },
     {
@@ -1004,8 +644,8 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": 15,
-      "isUpcoming": true,
+      "hoursFromNow": -9.3,
+      "isUpcoming": false,
       "isPast": false
     },
     {
@@ -1016,8 +656,8 @@
       "forecast": null,
       "previous": "0.0%",
       "actual": null,
-      "hoursFromNow": 15.8,
-      "isUpcoming": true,
+      "hoursFromNow": -8.5,
+      "isUpcoming": false,
       "isPast": false
     },
     {
@@ -1028,8 +668,8 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": 19.3,
-      "isUpcoming": true,
+      "hoursFromNow": -5,
+      "isUpcoming": false,
       "isPast": false
     },
     {
@@ -1040,10 +680,10 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": 19.6,
-      "isUpcoming": true,
+      "hoursFromNow": -4.7,
+      "isUpcoming": false,
       "isPast": false
     }
   ],
-  "updated": "2026-12-10T23:39:13.067Z"
+  "updated": "2026-12-11T23:59:35.289Z"
 }
