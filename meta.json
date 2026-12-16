@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T17:41:22.724Z",
-  "parisHour": 18,
+  "updated": "2026-12-16T23:34:25.061Z",
+  "parisHour": 0,
   "weekend": false,
-  "marketOpen": true,
+  "marketOpen": false,
   "spots": {
-    "EURUSD": 1.07674,
-    "GBPUSD": 1.28465,
-    "USDJPY": 161.782,
-    "AUDUSD": 0.64392,
-    "USDCAD": 1.44153,
-    "USDCHF": 0.86774,
-    "EURGBP": 0.83816,
-    "GBPJPY": 207.833,
-    "XAUUSD": 3713.65
+    "EURUSD": 1.07042,
+    "GBPUSD": 1.27627,
+    "USDJPY": 162.088,
+    "AUDUSD": 0.63996,
+    "USDCAD": 1.4467,
+    "USDCHF": 0.87139,
+    "EURGBP": 0.83871,
+    "GBPJPY": 206.868,
+    "XAUUSD": 3656.78
   },
   "fetchStats": {
     "ohlcPairs": 7,
