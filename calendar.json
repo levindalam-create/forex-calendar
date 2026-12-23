@@ -8,7 +8,7 @@
       "forecast": "0.4%",
       "previous": "0.4%",
       "actual": null,
-      "hoursFromNow": -48.2,
+      "hoursFromNow": -62,
       "isUpcoming": false,
       "isPast": false
     },
@@ -20,7 +20,7 @@
       "forecast": "3.00%",
       "previous": "3.00%",
       "actual": null,
-      "hoursFromNow": -47.7,
+      "hoursFromNow": -61.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -32,7 +32,7 @@
       "forecast": "3.50%",
       "previous": "3.50%",
       "actual": null,
-      "hoursFromNow": -47.7,
+      "hoursFromNow": -61.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -44,7 +44,7 @@
       "forecast": null,
       "previous": "5.0%",
       "actual": null,
-      "hoursFromNow": -46.7,
+      "hoursFromNow": -60.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -56,7 +56,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -37.7,
+      "hoursFromNow": -51.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -68,7 +68,7 @@
       "forecast": "8",
       "previous": "9",
       "actual": null,
-      "hoursFromNow": -37.7,
+      "hoursFromNow": -51.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -80,7 +80,7 @@
       "forecast": "-17",
       "previous": "-17",
       "actual": null,
-      "hoursFromNow": -33.7,
+      "hoursFromNow": -47.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -92,7 +92,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -24.2,
+      "hoursFromNow": -38,
       "isUpcoming": false,
       "isPast": false
     },
@@ -104,7 +104,7 @@
       "forecast": null,
       "previous": "2.3%",
       "actual": null,
-      "hoursFromNow": -19.7,
+      "hoursFromNow": -33.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -116,7 +116,7 @@
       "forecast": "-20.1B",
       "previous": "-19.9B",
       "actual": null,
-      "hoursFromNow": -17.7,
+      "hoursFromNow": -31.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -128,7 +128,7 @@
       "forecast": "0.7%",
       "previous": "0.7%",
       "actual": null,
-      "hoursFromNow": -17.7,
+      "hoursFromNow": -31.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -140,7 +140,7 @@
       "forecast": "10.9B",
       "previous": "17.0B",
       "actual": null,
-      "hoursFromNow": -17.7,
+      "hoursFromNow": -31.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -152,7 +152,7 @@
       "forecast": "0.4%",
       "previous": "0.4%",
       "actual": null,
-      "hoursFromNow": -17.7,
+      "hoursFromNow": -31.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -164,7 +164,7 @@
       "forecast": null,
       "previous": "1.3K",
       "actual": null,
-      "hoursFromNow": -11.5,
+      "hoursFromNow": -25.3,
       "isUpcoming": false,
       "isPast": false
     },
@@ -176,7 +176,7 @@
       "forecast": "-0.1%",
       "previous": "-0.2%",
       "actual": null,
-      "hoursFromNow": -11.2,
+      "hoursFromNow": -25,
       "isUpcoming": false,
       "isPast": false
     },
@@ -188,7 +188,7 @@
       "forecast": null,
       "previous": "-0.3%",
       "actual": null,
-      "hoursFromNow": -10.7,
+      "hoursFromNow": -24.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -200,7 +200,7 @@
       "forecast": "101.6",
       "previous": "103.3",
       "actual": null,
-      "hoursFromNow": -9.7,
+      "hoursFromNow": -23.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -212,7 +212,7 @@
       "forecast": "4",
       "previous": "3",
       "actual": null,
-      "hoursFromNow": -9.7,
+      "hoursFromNow": -23.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -224,9 +224,9 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -3.2,
+      "hoursFromNow": -17,
       "isUpcoming": false,
-      "isPast": true
+      "isPast": false
     },
     {
       "title": "Monetary Policy Meeting Minutes",
@@ -236,9 +236,9 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -0.9,
+      "hoursFromNow": -14.7,
       "isUpcoming": false,
-      "isPast": true
+      "isPast": false
     },
     {
       "title": "German Import Prices m/m",
@@ -248,20 +248,8 @@
       "forecast": "-0.4%",
       "previous": "1.8%",
       "actual": null,
-      "hoursFromNow": 6.3,
-      "isUpcoming": true,
-      "isPast": false
-    },
-    {
-      "title": "Foreign Direct Investment ytd/y",
-      "currency": "CNY",
-      "impact": "Low",
-      "date": "2026-12-23T02:02:00-05:00",
-      "forecast": null,
-      "previous": "-2.4%",
-      "actual": null,
-      "hoursFromNow": 6.3,
-      "isUpcoming": true,
+      "hoursFromNow": -7.5,
+      "isUpcoming": false,
       "isPast": false
     },
     {
@@ -272,8 +260,8 @@
       "forecast": null,
       "previous": "2.3",
       "actual": null,
-      "hoursFromNow": 8.3,
-      "isUpcoming": true,
+      "hoursFromNow": -5.5,
+      "isUpcoming": false,
       "isPast": false
     },
     {
@@ -284,9 +272,9 @@
       "forecast": "0.2%",
       "previous": "-0.3%",
       "actual": null,
-      "hoursFromNow": 12.8,
-      "isUpcoming": true,
-      "isPast": false
+      "hoursFromNow": -1,
+      "isUpcoming": false,
+      "isPast": true
     },
     {
       "title": "Core PCE Price Index m/m",
@@ -296,9 +284,9 @@
       "forecast": "0.2%",
       "previous": "0.3%",
       "actual": null,
-      "hoursFromNow": 12.8,
-      "isUpcoming": true,
-      "isPast": false
+      "hoursFromNow": -1,
+      "isUpcoming": false,
+      "isPast": true
     },
     {
       "title": "Final GDP q/q",
@@ -308,9 +296,9 @@
       "forecast": "4.3%",
       "previous": "4.3%",
       "actual": null,
-      "hoursFromNow": 12.8,
-      "isUpcoming": true,
-      "isPast": false
+      "hoursFromNow": -1,
+      "isUpcoming": false,
+      "isPast": true
     },
     {
       "title": "Final GDP Price Index q/q",
@@ -320,9 +308,9 @@
       "forecast": "1.9%",
       "previous": "1.9%",
       "actual": null,
-      "hoursFromNow": 12.8,
-      "isUpcoming": true,
-      "isPast": false
+      "hoursFromNow": -1,
+      "isUpcoming": false,
+      "isPast": true
     },
     {
       "title": "Core Durable Goods Orders m/m",
@@ -332,9 +320,9 @@
       "forecast": "0.4%",
       "previous": "0.5%",
       "actual": null,
-      "hoursFromNow": 12.8,
-      "isUpcoming": true,
-      "isPast": false
+      "hoursFromNow": -1,
+      "isUpcoming": false,
+      "isPast": true
     },
     {
       "title": "Durable Goods Orders m/m",
@@ -344,9 +332,9 @@
       "forecast": "-0.7%",
       "previous": "0.2%",
       "actual": null,
-      "hoursFromNow": 12.8,
-      "isUpcoming": true,
-      "isPast": false
+      "hoursFromNow": -1,
+      "isUpcoming": false,
+      "isPast": true
     },
     {
       "title": "Personal Income m/m",
@@ -356,9 +344,9 @@
       "forecast": "0.3%",
       "previous": "0.7%",
       "actual": null,
-      "hoursFromNow": 12.8,
-      "isUpcoming": true,
-      "isPast": false
+      "hoursFromNow": -1,
+      "isUpcoming": false,
+      "isPast": true
     },
     {
       "title": "Personal Spending m/m",
@@ -368,9 +356,21 @@
       "forecast": "0.3%",
       "previous": "0.3%",
       "actual": null,
-      "hoursFromNow": 12.8,
-      "isUpcoming": true,
-      "isPast": false
+      "hoursFromNow": -1,
+      "isUpcoming": false,
+      "isPast": true
+    },
+    {
+      "title": "Unemployment Claims",
+      "currency": "USD",
+      "impact": "Low",
+      "date": "2026-12-23T08:30:00-05:00",
+      "forecast": "190K",
+      "previous": "181K",
+      "actual": null,
+      "hoursFromNow": -1,
+      "isUpcoming": false,
+      "isPast": true
     },
     {
       "title": "New Home Sales",
@@ -380,7 +380,7 @@
       "forecast": "655K",
       "previous": "701K",
       "actual": null,
-      "hoursFromNow": 14.3,
+      "hoursFromNow": 0.5,
       "isUpcoming": true,
       "isPast": false
     },
@@ -392,7 +392,7 @@
       "forecast": "-0.9M",
       "previous": "-2.1M",
       "actual": null,
-      "hoursFromNow": 14.8,
+      "hoursFromNow": 1,
       "isUpcoming": true,
       "isPast": false
     },
@@ -404,7 +404,7 @@
       "forecast": "-100B",
       "previous": "-55B",
       "actual": null,
-      "hoursFromNow": 16.3,
+      "hoursFromNow": 2.5,
       "isUpcoming": true,
       "isPast": false
     },
@@ -416,7 +416,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": 17.8,
+      "hoursFromNow": 4,
       "isUpcoming": true,
       "isPast": false
     },
@@ -428,7 +428,7 @@
       "forecast": "4.0%",
       "previous": "4.2%",
       "actual": null,
-      "hoursFromNow": 23.1,
+      "hoursFromNow": 9.3,
       "isUpcoming": true,
       "isPast": false
     },
@@ -440,8 +440,20 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": 24.3,
-      "isUpcoming": false,
+      "hoursFromNow": 10.6,
+      "isUpcoming": true,
+      "isPast": false
+    },
+    {
+      "title": "Foreign Direct Investment ytd/y",
+      "currency": "CNY",
+      "impact": "Low",
+      "date": "2026-12-24T02:02:00-05:00",
+      "forecast": null,
+      "previous": "-2.4%",
+      "actual": null,
+      "hoursFromNow": 16.5,
+      "isUpcoming": true,
       "isPast": false
     },
     {
@@ -452,20 +464,8 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": 30.3,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
-      "title": "Unemployment Claims",
-      "currency": "USD",
-      "impact": "Low",
-      "date": "2026-12-24T08:30:00-05:00",
-      "forecast": "190K",
-      "previous": "181K",
-      "actual": null,
-      "hoursFromNow": 36.8,
-      "isUpcoming": false,
+      "hoursFromNow": 16.5,
+      "isUpcoming": true,
       "isPast": false
     },
     {
@@ -476,7 +476,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": 43.3,
+      "hoursFromNow": 29.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -488,7 +488,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": 44.3,
+      "hoursFromNow": 30.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -500,7 +500,7 @@
       "forecast": "3.2%",
       "previous": "2.9%",
       "actual": null,
-      "hoursFromNow": 46.8,
+      "hoursFromNow": 33,
       "isUpcoming": false,
       "isPast": false
     },
@@ -512,7 +512,7 @@
       "forecast": "2.4%",
       "previous": "2.4%",
       "actual": null,
-      "hoursFromNow": 46.8,
+      "hoursFromNow": 33,
       "isUpcoming": false,
       "isPast": false
     },
@@ -524,7 +524,7 @@
       "forecast": "0.5%",
       "previous": "-10.0%",
       "actual": null,
-      "hoursFromNow": 52.3,
+      "hoursFromNow": 38.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -536,7 +536,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": 54.3,
+      "hoursFromNow": 40.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -548,7 +548,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": 54.3,
+      "hoursFromNow": 40.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -560,7 +560,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": 54.3,
+      "hoursFromNow": 40.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -572,7 +572,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": 54.3,
+      "hoursFromNow": 40.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -584,7 +584,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": 55.3,
+      "hoursFromNow": 41.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -596,7 +596,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": 60.3,
+      "hoursFromNow": 46.5,
       "isUpcoming": false,
       "isPast": false
     },
@@ -608,10 +608,10 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": 60.3,
+      "hoursFromNow": 46.5,
       "isUpcoming": false,
       "isPast": false
     }
   ],
-  "updated": "2026-12-23T00:44:34.756Z"
+  "updated": "2026-12-23T14:30:03.843Z"
 }
