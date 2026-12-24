@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T00:14:20.496Z",
-  "parisHour": 1,
+  "updated": "2026-12-24T14:31:22.701Z",
+  "parisHour": 15,
   "weekend": false,
   "marketOpen": true,
   "spots": {
@@ -12,10 +12,10 @@
     "USDCHF": 0.86581,
     "EURGBP": 0.83688,
     "GBPJPY": 206.379,
-    "XAUUSD": 3589.83
+    "XAUUSD": 3647.87
   },
   "fetchStats": {
-    "ohlcPairs": 7,
+    "ohlcPairs": 6,
     "newsCount": 0,
     "cotUpdated": false
   }
