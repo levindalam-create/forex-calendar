@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-25T19:59:07.904Z",
-  "parisHour": 20,
+  "updated": "2026-12-25T23:41:27.847Z",
+  "parisHour": 0,
   "weekend": false,
-  "marketOpen": true,
+  "marketOpen": false,
   "spots": {
     "EURUSD": 1.0703,
     "GBPUSD": 1.27862,

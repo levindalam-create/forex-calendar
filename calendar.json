@@ -1,18 +1,6 @@
 {
   "events": [
     {
-      "title": "API Weekly Statistical Bulletin",
-      "currency": "USD",
-      "impact": "Low",
-      "date": "2026-12-22T16:30:00-05:00",
-      "forecast": null,
-      "previous": null,
-      "actual": null,
-      "hoursFromNow": -70.5,
-      "isUpcoming": false,
-      "isPast": false
-    },
-    {
       "title": "Monetary Policy Meeting Minutes",
       "currency": "JPY",
       "impact": "Low",
@@ -20,7 +8,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -68.1,
+      "hoursFromNow": -71.8,
       "isUpcoming": false,
       "isPast": false
     },
@@ -32,7 +20,7 @@
       "forecast": "-0.4%",
       "previous": "1.8%",
       "actual": null,
-      "hoursFromNow": -61,
+      "hoursFromNow": -64.7,
       "isUpcoming": false,
       "isPast": false
     },
@@ -44,7 +32,7 @@
       "forecast": null,
       "previous": "2.3",
       "actual": null,
-      "hoursFromNow": -59,
+      "hoursFromNow": -62.7,
       "isUpcoming": false,
       "isPast": false
     },
@@ -56,7 +44,7 @@
       "forecast": "0.2%",
       "previous": "-0.3%",
       "actual": null,
-      "hoursFromNow": -54.5,
+      "hoursFromNow": -58.2,
       "isUpcoming": false,
       "isPast": false
     },
@@ -68,7 +56,7 @@
       "forecast": "0.2%",
       "previous": "0.3%",
       "actual": null,
-      "hoursFromNow": -54.5,
+      "hoursFromNow": -58.2,
       "isUpcoming": false,
       "isPast": false
     },
@@ -80,7 +68,7 @@
       "forecast": "4.3%",
       "previous": "4.3%",
       "actual": null,
-      "hoursFromNow": -54.5,
+      "hoursFromNow": -58.2,
       "isUpcoming": false,
       "isPast": false
     },
@@ -92,7 +80,7 @@
       "forecast": "1.9%",
       "previous": "1.9%",
       "actual": null,
-      "hoursFromNow": -54.5,
+      "hoursFromNow": -58.2,
       "isUpcoming": false,
       "isPast": false
     },
@@ -104,7 +92,7 @@
       "forecast": "0.4%",
       "previous": "0.5%",
       "actual": null,
-      "hoursFromNow": -54.5,
+      "hoursFromNow": -58.2,
       "isUpcoming": false,
       "isPast": false
     },
@@ -116,7 +104,7 @@
       "forecast": "-0.7%",
       "previous": "0.2%",
       "actual": null,
-      "hoursFromNow": -54.5,
+      "hoursFromNow": -58.2,
       "isUpcoming": false,
       "isPast": false
     },
@@ -128,7 +116,7 @@
       "forecast": "0.3%",
       "previous": "0.7%",
       "actual": null,
-      "hoursFromNow": -54.5,
+      "hoursFromNow": -58.2,
       "isUpcoming": false,
       "isPast": false
     },
@@ -140,7 +128,7 @@
       "forecast": "0.3%",
       "previous": "0.3%",
       "actual": null,
-      "hoursFromNow": -54.5,
+      "hoursFromNow": -58.2,
       "isUpcoming": false,
       "isPast": false
     },
@@ -152,7 +140,7 @@
       "forecast": "190K",
       "previous": "181K",
       "actual": null,
-      "hoursFromNow": -54.5,
+      "hoursFromNow": -58.2,
       "isUpcoming": false,
       "isPast": false
     },
@@ -164,7 +152,7 @@
       "forecast": "655K",
       "previous": "701K",
       "actual": null,
-      "hoursFromNow": -53,
+      "hoursFromNow": -56.7,
       "isUpcoming": false,
       "isPast": false
     },
@@ -176,7 +164,7 @@
       "forecast": "-0.9M",
       "previous": "-2.1M",
       "actual": null,
-      "hoursFromNow": -52.5,
+      "hoursFromNow": -56.2,
       "isUpcoming": false,
       "isPast": false
     },
@@ -188,7 +176,7 @@
       "forecast": "-100B",
       "previous": "-55B",
       "actual": null,
-      "hoursFromNow": -51,
+      "hoursFromNow": -54.7,
       "isUpcoming": false,
       "isPast": false
     },
@@ -200,7 +188,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -49.5,
+      "hoursFromNow": -53.2,
       "isUpcoming": false,
       "isPast": false
     },
@@ -212,7 +200,7 @@
       "forecast": "4.0%",
       "previous": "4.2%",
       "actual": null,
-      "hoursFromNow": -44.1,
+      "hoursFromNow": -47.8,
       "isUpcoming": false,
       "isPast": false
     },
@@ -224,7 +212,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -40.2,
+      "hoursFromNow": -43.9,
       "isUpcoming": false,
       "isPast": false
     },
@@ -236,7 +224,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -36.9,
+      "hoursFromNow": -40.6,
       "isUpcoming": false,
       "isPast": false
     },
@@ -248,7 +236,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -24,
+      "hoursFromNow": -27.7,
       "isUpcoming": false,
       "isPast": false
     },
@@ -260,7 +248,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -23,
+      "hoursFromNow": -26.7,
       "isUpcoming": false,
       "isPast": false
     },
@@ -272,7 +260,7 @@
       "forecast": "3.2%",
       "previous": "2.9%",
       "actual": null,
-      "hoursFromNow": -20.5,
+      "hoursFromNow": -24.2,
       "isUpcoming": false,
       "isPast": false
     },
@@ -284,7 +272,7 @@
       "forecast": "2.4%",
       "previous": "2.4%",
       "actual": null,
-      "hoursFromNow": -20.5,
+      "hoursFromNow": -24.2,
       "isUpcoming": false,
       "isPast": false
     },
@@ -296,7 +284,7 @@
       "forecast": "0.5%",
       "previous": "-10.0%",
       "actual": null,
-      "hoursFromNow": -15,
+      "hoursFromNow": -18.7,
       "isUpcoming": false,
       "isPast": false
     },
@@ -308,7 +296,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -13,
+      "hoursFromNow": -16.7,
       "isUpcoming": false,
       "isPast": false
     },
@@ -320,7 +308,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -13,
+      "hoursFromNow": -16.7,
       "isUpcoming": false,
       "isPast": false
     },
@@ -332,7 +320,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -12.9,
+      "hoursFromNow": -16.6,
       "isUpcoming": false,
       "isPast": false
     },
@@ -344,7 +332,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -12.9,
+      "hoursFromNow": -16.6,
       "isUpcoming": false,
       "isPast": false
     },
@@ -356,7 +344,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -12,
+      "hoursFromNow": -15.7,
       "isUpcoming": false,
       "isPast": false
     },
@@ -368,7 +356,7 @@
       "forecast": null,
       "previous": "-2.4%",
       "actual": null,
-      "hoursFromNow": -11,
+      "hoursFromNow": -14.7,
       "isUpcoming": false,
       "isPast": false
     },
@@ -380,7 +368,7 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -7,
+      "hoursFromNow": -10.7,
       "isUpcoming": false,
       "isPast": false
     },
@@ -392,10 +380,10 @@
       "forecast": null,
       "previous": null,
       "actual": null,
-      "hoursFromNow": -7,
+      "hoursFromNow": -10.7,
       "isUpcoming": false,
       "isPast": false
     }
   ],
-  "updated": "2026-12-25T19:58:23.862Z"
+  "updated": "2026-12-25T23:40:51.722Z"
 }
