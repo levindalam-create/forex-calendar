@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T21:12:09.910Z",
-  "parisHour": 22,
+  "updated": "2027-01-01T01:54:20.797Z",
+  "parisHour": 2,
   "weekend": false,
   "marketOpen": true,
   "spots": {
@@ -17,6 +17,6 @@
   "fetchStats": {
     "ohlcPairs": 7,
     "newsCount": 0,
-    "cotUpdated": false
+    "cotUpdated": true
   }
 }
